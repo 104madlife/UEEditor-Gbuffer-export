@@ -1,0 +1,23 @@
+{
+  "FileVersion": 3,
+  "Version": 1,
+  "VersionName": "0.1.0",
+  "FriendlyName": "GBuffer Capture",
+  "Description": "Capture depth, normal, and motion-vector style buffers to image sequences from a level actor.",
+  "Category": "Rendering",
+  "CanContainContent": false,
+  "Installed": false,
+  "Plugins": [
+    {
+      "Name": "UnrealCV",
+      "Enabled": true
+    }
+  ],
+  "Modules": [
+    {
+      "Name": "GBufferCapture",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    }
+  ]
+}
